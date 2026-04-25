@@ -1,0 +1,22 @@
+name: scrnaseq-pbmc3k
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - anndata
+  - scanpy
+  - python-igraph
+  - leidenalg
+  - h5py
+  - pip:
+      - scrublet
+      - celltypist
