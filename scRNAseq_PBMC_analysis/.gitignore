@@ -1,0 +1,47 @@
+# Data — datasets are downloaded at runtime, not committed
+data/*
+!data/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# CellTypist model cache (downloaded at runtime)
+.celltypist/
+celltypist/
+
+# Scanpy data cache
+.scanpy/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Processed AnnData output — regenerable by running the notebook
+results/pbmc3k_processed.h5ad
